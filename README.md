@@ -25,3 +25,7 @@ npm run dev
 - SKU uniqueness is enforced per authenticated user. User data and bucket paths are scoped through RLS.
 
 The SQL is **not automatically applied** by the app; it must be run once in Supabase SQL Editor. Product fields are intentionally compact for a same-day demo.
+
+## Supermarket sample catalog
+
+After running `supabase/setup.sql`, run [`supabase/seed-demo.sql`](supabase/seed-demo.sql) in the SQL Editor to add 20 sample grocery, produce, dairy, bakery and pantry products to the account `infoexplorewings@gmail.com`. The seed uses idempotent per-user SKU conflicts and product image paths to generated product packshots. Sample products start without barcodes; open a product and use **Generate barcode** to create and store its SKU barcode assets.

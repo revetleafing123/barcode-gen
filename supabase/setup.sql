@@ -7,6 +7,7 @@ create table if not exists public.products (
   name text not null check (char_length(name) between 1 and 120),
   sku text not null check (char_length(sku) between 1 and 64),
   category text default 'General',
+  product_image_path text,
   price numeric(12,2) check (price is null or price >= 0),
   barcode_value text,
   barcode_format text not null default 'CODE128',
@@ -17,6 +18,7 @@ create table if not exists public.products (
   constraint products_owner_sku_unique unique(user_id, sku)
 );
 
+alter table public.products add column if not exists product_image_path text;
 alter table public.products enable row level security;
 drop policy if exists "Users manage their own products" on public.products;
 create policy "Users manage their own products" on public.products

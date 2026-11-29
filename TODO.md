@@ -7,3 +7,4 @@
 - [ ] Regeneration behavior: Regenerate a barcode image while preserving its barcode value; changing the barcode value is a separate explicit action.
 - [ ] Durable barcode assets: Persist barcode PNG/SVG assets in Supabase object storage and associate their references with the product record.
 - [ ] Preview and downloads: Preview a product barcode and download it as PNG or SVG.
+- [ ] Supermarket demo catalog: Seed 20 representative supermarket products (groceries, pantry, dairy, bakery, produce, beverages and household essentials) with a relevant product image for each, scoped to the ordinary demo account; the seed is safe to run after the products schema exists.
